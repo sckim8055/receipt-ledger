@@ -1,0 +1,11 @@
+# 실행 의존성 — pip install -r requirements.txt
+PyYAML>=6.0
+requests>=2.31
+watchdog>=4.0
+google-auth>=2.29
+google-auth-oauthlib>=1.2
+google-api-python-client>=2.126
+
+# 개발 의존성
+pytest>=8.0
+ruff>=0.4

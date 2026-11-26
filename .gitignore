@@ -1,0 +1,31 @@
+# 비밀 정보 — 절대 커밋 금지
+config.yaml
+credentials.json
+token.json
+service_account.json
+*service_account*.json
+token.jso*
+*.key
+# 머신 전용 파이썬 경로 — 배포 금지 (같은 줄 뒤 주석은 gitignore 가 패턴으로 읽으므로 줄을 나눈다)
+python.local.bat
+
+# 로컬 상태·로그
+/state/
+*.log
+
+# 파이썬
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.ruff_cache/
+dist/
+
+# 배포 검사용 개인 단어 목록 (로컬 전용)
+.dist-deny
+
+# 실제 운영 데이터·배포본·백업 (저장소에 올리지 않는다)
+receipt-ledger-data/
+배포/
+_backup/
+samples/
